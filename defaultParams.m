@@ -1,4 +1,3 @@
-
 function p = defaultParams()
     % Default parameter values
     % Model parameters
@@ -11,10 +10,10 @@ function p = defaultParams()
     p.p = 0.1;            % Birth susceptibility rate
 
     % Enhanced Model Parameters
-    p.k = 0.05;           % Responsiveness to recovery level
+    p.k = 0.5;           % Responsiveness to recovery level
     p.gamma_max = 0.3;    % Max recovery rate
     p.r = 0.2;            % Patch rollout steepness
-    p.t0 = 10;            % Patch deployment midpoint
+    p.t0 = 20;            % Patch deployment midpoint
     p.omega0 = 0.05;      % Base immunity loss rate
     p.A = 0.02;           % Seasonal amplitude
     p.lambda = 2*pi/12;   % Seasonal frequency (yearly)
