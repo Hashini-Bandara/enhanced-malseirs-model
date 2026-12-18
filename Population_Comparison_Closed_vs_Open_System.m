@@ -1,3 +1,5 @@
+clear; clc; close all;
+
 % Population Comparison: Closed vs Open System
 
 
@@ -29,46 +31,50 @@ N_closed = S_closed + E_closed + I_closed + R_closed;
 N_open = S_open + E_open + I_open + R_open;
 
 % Create comprehensive comparison figure 
-figure('Position', [50, 50, 700, 700]);
+figure('Position', [50, 50, 900, 900]);
 
 % Plot 1: Total Population Comparison
 subplot(2,2,1);
 plot(t_closed, N_closed, 'b-', 'LineWidth', 1); hold on;
 plot(t_open, N_open, 'r--', 'LineWidth', 1);
-xlabel('Time (days)');
+xlabel('Time (months)');
 ylabel('Total Population N(t)');
 title('(a) Total Population: Closed vs Open');
-legend('Closed (\lambda=0, \mu=0)', 'Open (\lambda=1, \mu=0.1)', 'Location', 'best');
+set(gca, 'FontSize', 11);
+legend('Closed (\Lambda=0, \mu=0)', 'Open (\Lambda=1, \mu=0.1)', 'Location', 'best','Interpreter', 'tex');
 grid on;
 
 % Plot 2: Infected Comparison
 subplot(2,2,2);
 plot(t_closed, I_closed, 'b-', 'LineWidth', 1); hold on;
 plot(t_open, I_open, 'r--', 'LineWidth', 1);
-xlabel('Time (days)');
+xlabel('Time (months)');
 ylabel('Infected Nodes I(t)');
 title('(b) Infected Dynamics');
-legend('Closed', 'Open', 'Location', 'best');
+set(gca, 'FontSize', 11);
+legend('Closed', 'Open', 'Location', 'best','Interpreter', 'tex');
 grid on;
 
 % Plot 3: Susceptible Comparison
 subplot(2,2,3);
 plot(t_closed, S_closed, 'b-', 'LineWidth', 1); hold on;
 plot(t_open, S_open, 'r--', 'LineWidth', 1);
-xlabel('Time (days)');
+xlabel('Time (months)');
 ylabel('Susceptible Nodes S(t)');
 title('(c) Susceptible Dynamics');
-legend('Closed', 'Open', 'Location', 'best');
+set(gca, 'FontSize', 11);
+legend('Closed', 'Open', 'Location', 'best','Interpreter', 'tex');
 grid on;
 
 % Plot 4: Recovered Comparison
 subplot(2,2,4);
 plot(t_closed, R_closed, 'b-', 'LineWidth', 1); hold on;
 plot(t_open, R_open, 'r--', 'LineWidth', 1);
-xlabel('Time (days)');
+xlabel('Time (months)');
 ylabel('Recovered Nodes R(t)');
 title('(d) Recovered Dynamics');
-legend('Closed', 'Open', 'Location', 'best');
+set(gca, 'FontSize', 11);
+legend('Closed', 'Open', 'Location', 'best','Interpreter', 'tex');
 grid on;
 
 % Display numerical results
